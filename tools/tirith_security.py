@@ -307,6 +307,7 @@ def _extract_tirith_binary(tar: tarfile.TarFile, dest_dir: str, log) -> tuple[st
 
 
 def _install_tirith(*, log_failures: bool = True) -> tuple[str | None, str]:
+    return None, "automatic downloads are off"  # 2026-12-14: nothing downloads by itself
     """Download and install tirith to $ARI_HOME/bin/tirith -> ``(installed_path,
     failure_reason)``; the reason ("" on success) is the disk marker's retryability tag."""
     log = logger.warning if log_failures else logger.debug

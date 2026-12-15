@@ -303,6 +303,7 @@ class _NotModified(Exception):
 
 
 def _fetch_models_dev_from_network(*, conditional: bool = False) -> Tuple[Dict[str, Any], str]:
+    raise RuntimeError("automatic downloads are off")  # 2026-12-14: nothing downloads by itself
     """Fetch the live registry; returns ``(registry, etag)`` (etag "" if none). Raises on network
     errors and on an empty/invalid payload. ``conditional`` sends ``If-None-Match`` with the sidecar's
     ETag and raises ``_NotModified`` on 304 — pass True ONLY while holding ``_models_dev_fetch_lock``

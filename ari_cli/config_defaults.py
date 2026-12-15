@@ -1735,7 +1735,7 @@ DEFAULT_CONFIG = {
         # Lazy-install opt-in backend packages from PyPI when a backend that needs them is first
         # enabled (e.g. `elevenlabs`). False = require explicit pip install for everything beyond
         # the base set (restricted/audited/air-gapped environments).
-        "allow_lazy_installs": True,
+        "allow_lazy_installs": False,
     },
 
     "cron": {
@@ -1979,7 +1979,7 @@ DEFAULT_CONFIG = {
     # URL (falls back to the in-repo snapshot on network failure), so picker lists update without a
     # release. Default URL is served by the docs-site GitHub Pages deploy.
     "model_catalog": {
-        "enabled": True,
+        "enabled": False,
         "url": "https://raw.githubusercontent.com/crystalwizard/ari-agent/main/website/static/api/model-catalog.json",
         # Disk cache TTL in minutes. The gateway refreshes in the background on this cadence; the
         # CLI refetches on the next /model or `ari model` once the cache is older. Network
@@ -2343,7 +2343,7 @@ DEFAULT_CONFIG = {
         "exclude_roots": [],
         # Missing server binaries: auto = install via npm/go/pip into <ARI_HOME>/lsp/bin/ on
         # first use; manual = only binaries on PATH; off = alias for manual.
-        "install_strategy": "auto",
+        "install_strategy": "manual",
         # Node package manager for the npm-recipe servers: npm | pnpm | yarn. Installs still land in
         # <ARI_HOME>/lsp/node_modules; a configured manager that is not installed, or an unknown
         # value, skips the install (no silent fallback to npm) so a pnpm/yarn supply-chain policy is
@@ -2413,7 +2413,7 @@ DEFAULT_CONFIG = {
             # clearing the matching .env line.
             "override_existing": True,
             # Auto-download bws into ~/.ari/bin/ on first use; False = bws must be on PATH.
-            "auto_install": True,
+            "auto_install": False,
             # Passed to bws as BWS_SERVER_URL. Empty = US Cloud (bws default);
             # https://vault.bitwarden.eu for EU; your own URL for self-hosted.
             "server_url": "",
@@ -2509,7 +2509,7 @@ DEFAULT_CONFIG = {
         # Tunnel listener port; sandboxes get HTTPS_PROXY=http://<host>:<port>.
         "tunnel_port": 9090,
         # Auto-download the pinned binary into ~/.ari/bin/; False = iron-proxy on PATH.
-        "auto_install": True,
+        "auto_install": False,
         # Upstream secret source: env = process env; bitwarden = refetch via `bws secret list` on
         # each proxy restart (requires secrets.bitwarden.enabled).
         "credential_source": "env",
