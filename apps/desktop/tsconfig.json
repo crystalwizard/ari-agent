@@ -1,0 +1,31 @@
+{
+  "compilerOptions": {
+    "target": "ES2023",
+    "useDefineForClassFields": true,
+    "lib": ["DOM", "DOM.Iterable", "ES2023"],
+    "types": ["node"],
+    "allowJs": false,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "strict": true,
+    "forceConsistentCasingInFileNames": true,
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "react-jsx",
+    "paths": {
+      "@/*": ["./src/*"],
+      "@ari/plugin-sdk": ["./src/sdk/index.ts"],
+      "@ari/shared/ansi": ["../shared/src/ansi.ts"],
+      "@ari/shared/billing": ["../shared/src/billing-types.ts"],
+      "@ari/shared/color": ["../shared/src/color.ts"],
+      "@ari/shared/i18n": ["../shared/src/i18n.ts"],
+      "@ari/shared/translucency": ["../shared/src/translucency.ts"],
+      "@ari/shared": ["../shared/src/index.ts"]
+    }
+  },
+  "include": ["src", "../shared/src"],
+  "exclude": ["e2e", "electron", "playwright.config.ts"]
+}
