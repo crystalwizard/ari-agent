@@ -6,7 +6,6 @@
 
 Achievement system for the Ari Dashboard: collectible, tiered badges generated from real local Ari session history.
 
-![Ari Achievements dashboard](docs/assets/achievements-dashboard-hd.png)
 
 The screenshots use temporary demo tier data to show the full visual range. The plugin itself reads real local Ari session history by default.
 
